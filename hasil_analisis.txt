@@ -1,0 +1,26 @@
+SKENARIO A
+Nasib planet (diagnostik): EJECTED (indikasi)
+Indikator akhir: r_COM=2247.381 AU dan energi spesifik pendekatan=2.587534e+02 AU^2/tahun^2. Perlu verifikasi lintasan lebih panjang sebelum menyimpulkan ejection.
+Galat energi relatif maksimum: 7.573653e-15
+Galat energi relatif akhir: 6.456229e-15
+Jarak planet-bintang minimum (seluruh simulasi): 0.124359 AU
+Jarak planet-bintang maksimum (seluruh simulasi): 2247.975955 AU
+
+SKENARIO B
+Nasib planet (diagnostik): EJECTED (indikasi)
+Indikator akhir: r_COM=2247.574 AU dan energi spesifik pendekatan=2.587980e+02 AU^2/tahun^2. Perlu verifikasi lintasan lebih panjang sebelum menyimpulkan ejection.
+Galat energi relatif maksimum: 7.449495e-15
+Galat energi relatif akhir: 6.580387e-15
+Jarak planet-bintang minimum (seluruh simulasi): 0.124310 AU
+Jarak planet-bintang maksimum (seluruh simulasi): 2248.168847 AU
+
+PARAMETER
+M1=1.0 M_sun, M2=0.95 M_sun, M3=1.07 M_sun
+YZ=69; DX_NIM=0.006900000000000001 AU
+Perturbasi tambahan skenario B=1e-06 AU
+Integrator=IAS15; epsilon=1e-9; T_MAX=100.0 tahun
+Interval output=0.05 tahun
+
+CATATAN: Klasifikasi S-type/P-type/ejection pada program ini merupakan
+diagnostik awal. Klaim kestabilan jangka panjang membutuhkan integrasi
+lebih lama dan pemeriksaan elemen orbit/energi yang lebih lengkap.
